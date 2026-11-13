@@ -12,8 +12,8 @@
   <img src="https://img.shields.io/badge/version-0.5%20alpha-1C8AB6?style=flat" alt="Version 0.5 alpha">
   <img src="https://img.shields.io/badge/Xposed%20API-102-1C8AB6?style=flat" alt="Xposed API 102">
   <img src="https://img.shields.io/badge/Android-9%2B-3DDC84?style=flat" alt="Android 9 or newer">
-  <img src="https://img.shields.io/badge/WhatsApp-2.26.45.12-25D366?style=flat" alt="WhatsApp 2.26.45.12">
-  <img src="https://img.shields.io/badge/Business-2.26.43.72-25D366?style=flat" alt="WhatsApp Business 2.26.43.72">
+  <img src="https://img.shields.io/badge/WhatsApp-2.26.45.13-25D366?style=flat" alt="WhatsApp 2.26.45.13">
+  <img src="https://img.shields.io/badge/Business-2.26.44.74-25D366?style=flat" alt="WhatsApp Business 2.26.44.74">
 </p>
 
 <p align="center">
@@ -28,8 +28,8 @@
 
 - Android 9 or newer, rooted
 - LSPosed with the modern Xposed API (API 102)
-- WhatsApp 2.26.38.10 to 2.26.45.12
-- WhatsApp Business 2.26.43.72
+- WhatsApp 2.26.38.10 to 2.26.45.13
+- WhatsApp Business 2.26.43.72 to 2.26.44.74
 
 > A newer WhatsApp can break a feature until the next update. The app's Home shows what is missing, and **Report issue** sends us what we need to fix it.
 
